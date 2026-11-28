@@ -5,6 +5,7 @@
 
 **Attack Command:**
 'smbclient -L //10[.]18[.]118[.]113 -U Administrator'
+![email overview](screenshot/TheGreenholt2.png)
 
 **Wazuh Detetcion:**
 I queried the Wazuh dashboard using the filter 'data.win.system.eventID: 4625'. Wazuh successfully correlated the failed authentication attempt, triggering a high-severity alert.
@@ -12,3 +13,14 @@ I queried the Wazuh dashboard using the filter 'data.win.system.eventID: 4625'. 
 *  **Target Account:** 'Administrator'
 *  **Attacker IP:** '10[.]18[.]118[.]254' (Parrot OS)
 *  **Failure Reason:** Unknown user name or bad password.
+
+
+![wazuh overview](screenshot/wazuh-dashboard.png)  
+
+
+![wazuh overview](screenshot/wazh-smb.png)  
+
+
+![wazuh overview](screenshot/wazuh-smb2.png)  
+
+![wazuh overview](screenshot/wazuh-smb3.png)
